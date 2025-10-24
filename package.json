@@ -1,5 +1,9 @@
 {
   "devDependencies": {
     "vite": "^7.1.11"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.9.2",
+    "react-redux": "^9.2.0"
   }
 }
